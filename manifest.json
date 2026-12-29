@@ -3,10 +3,14 @@
   "short_name": "Gülümseme",
   "description": "Birinci şahıs 3D korku oyunu",
   "lang": "tr",
-  "id": "./",
-  "start_url": "./",
+  "id": "gulumseme",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
   "orientation": "landscape",
   "background_color": "#000000",
   "theme_color": "#000000",

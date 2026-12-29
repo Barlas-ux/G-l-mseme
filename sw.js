@@ -1,4 +1,4 @@
-const C='gulumseme-4c8a5e19';
+const C='gulumseme-a0cbe12d';
 const A=['./','index.html','manifest.json','icon-180.png','icon-192.png','icon-512.png','maskable-512.png','https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(A)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('gulumseme-')&&n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
